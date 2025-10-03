@@ -1,4 +1,6 @@
 import './App.css';
+import Clock from './main/clock/Clock';
+import Tasks from './main/tasks/Tasks';
 
 function App() {
   return (
@@ -10,9 +12,13 @@ function App() {
         Welcome to the Study Room!
       </div>
       <div className='middle'>
-        <div className='durationButtons'>duration buttons</div>
-        <div className='timer'>1:00:00</div>
+        <div className='timer'>
+          <Clock initialMinutes={2} initialSeconds={30}/>
+        </div>
         <div className='timerFunctions'>start</div>
+        <div>
+          <Tasks/>
+        </div>
       </div>
     </div>
   );

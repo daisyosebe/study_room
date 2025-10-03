@@ -17,3 +17,33 @@
   font-size: 80px;
   margin: 20px;
 } */
+
+ /* TASK BOARD */
+
+.task-board {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.column {
+  flex: 1;
+  background: #f4f4f4;
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.column h3 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.task {
+  background: #ffffff;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 5px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+  cursor: grab;
+}
