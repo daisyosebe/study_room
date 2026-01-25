@@ -8,7 +8,7 @@ function App() {
       <header className="App-header">
           STUDY ROOM
       </header>
-      <div>
+      <div className='title'>
         Welcome to the Study Room!
       </div>
       <div className='middle'>
