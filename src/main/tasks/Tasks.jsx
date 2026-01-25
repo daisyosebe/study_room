@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 
 const TaskBoard = () => {
   const [tasks, setTasks] = useState([
-    { id: 1, title: "Task 1", time: 300, status: "To Do" }, // Time in seconds
+    { id: 1, title: "coding", time: 1200, status: "To Do" }, // Time in seconds
     { id: 2, title: "Task 2", time: 600, status: "In Progress" },
     { id: 3, title: "Task 3", time: 900, status: "Done" },
   ]);
@@ -69,9 +69,10 @@ const TaskBoard = () => {
                 <h4>{task.title}</h4>
                 <p>Time Left: {formatTime(task.time)}</p>
                 <div>
-                  <button
+                  <button 
                     onClick={() => moveTask(task.id, -1)}
                     disabled={status === "To Do"}
+                    style={{backgroundColor: '#e0a4b0', border: 'none', borderRadius: '5px', padding: '5px 10px', marginRight: '5px'}}
                   >
                     Move Back
                   </button>
@@ -80,6 +81,12 @@ const TaskBoard = () => {
                     disabled={status === "Done"}
                   >
                     Move Forward
+                  </button>
+                  <button >
+                    Restart
+                  </button>
+                  <button onClick={() => delete(tasks.id)}>
+                    Delete
                   </button>
                 </div>
               </div>
