@@ -3,10 +3,10 @@ import React, { useState, useEffect } from "react";
 const TaskBoard = () => {
   const [tasks, setTasks] = useState([
     { id: 1, title: "coding", time: 1200, status: "To Do" }, // Time in seconds
-    { id: 2, title: "Task 2", time: 600, status: "In Progress" },
-    { id: 3, title: "Task 3", time: 900, status: "Done" },
+    { id: 2, title: "Homework", time: 600, status: "In Progress" },
+    { id: 3, title: "Clean", time: 900, status: "Done" },
   ]);
-
+// User needs to be able to add tasks functionality
   const statuses = ["To Do", "In Progress", "Done"];
 
   // Timer logic
